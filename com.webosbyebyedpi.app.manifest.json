@@ -1,18 +1,18 @@
 {
   "id": "com.webosbyebyedpi.app",
-  "version": "2.6.6",
+  "version": "2.6.7",
   "type": "web",
   "title": "webOS ByeByeDPI",
   "appDescription": "ByeByeDPI DPI-bypass supervisor for rooted webOS TVs (loopback proxy, strategy probe, device-wide TUN capture).",
   "iconUri": "https://atlet99.github.io/webos-byebyedpi-pub/icon.png",
   "rootRequired": true,
-  "ipkUrl": "https://atlet99.github.io/webos-byebyedpi-pub/com.webosbyebyedpi.app_2.6.6_all.ipk",
+  "ipkUrl": "https://atlet99.github.io/webos-byebyedpi-pub/com.webosbyebyedpi.app_2.6.7_all.ipk",
   "ipkHash": {
-    "sha256": "18ae0950afc6d52f354165338e2f107b464525cc3a737791fd1cbd84b373d5a6"
+    "sha256": "b6856318e51b300e74ddecc6481f46879e97c6ec61bcd149c8a07bf3d27f6fae"
   },
-  "ipkSha256sum": "18ae0950afc6d52f354165338e2f107b464525cc3a737791fd1cbd84b373d5a6",
+  "ipkSha256sum": "b6856318e51b300e74ddecc6481f46879e97c6ec61bcd149c8a07bf3d27f6fae",
   "sourceUrl": "https://github.com/atlet99/webos-byebyedpi-pub",
-  "signature": "L2sgvpK1r41lQyAIR2B6uRnUSIjkiIdxH/2/+9DeXT0pbAGae1lhv60oj2phEscA8SapKGMn/kSBdqemo7aJHeEKoQsGk1w49BVOEcmTeZGRixI7AjYFZQ1vXmSwEGteMSFzmYnBoKZKMWAlnREIBbWimfhEihD15GSrQ6+wkj8jgNxhbEgEi/Hm6U0tkDhM7vcLAgZk2dF4eB6BaVPlsi+gq1TL+TQWRSMNY6PtmJ+5e3B/DlTaQ3fdUT4Gqcr3GbM/S07AFLCK+2VyuLUJ0/Hd+/5i2rZDQjZ7w8+FOOoUHIeTjOAyi94d+8hq1//F7s1WqR+0ud6Z5bf90uabtKx8xtDfXyLAeZZExgVvaKcylfIDT9tfoIIJdluQ4BGj8GZFJH7acpLQSJ8XjD9b1lmbGv2LTkZo2C+VNwVNLUoNj0Q36QZdB+PnQ5F6daw3+u3GbD2MkL348u7jAwRmBFD6mPvkElrEqJj4iChuPkuDMDPruI3DHszcH6jAMTOe",
+  "signature": "FNtcqyeyZRRRn8uOviHRraTDu3w4RJNxfai9lYT2gp0dwOy7KT+Fgp/OWx5EGRiGlUQmoxDtBirYDoqcq8B8lSqsWFzl/uIgxgW4Zj/HmH3Rgq+tqmzE/Q9CxgAcNUniw0Tv92/TYtkfs7RhO6bVz7Wosj5s+fJ00ajg5iyheC03BrJ/OZFdpRCj7TwUnc/kyg9L8Ve2ANUIHnCvJmeACvtyBuS24MI1ZLwQLFunM1IB5RmWdrovPQAaTjlfryMRVmtZEYJ58G50+oHZAiVDdlf5K3Oe/5crbAL34J2wSJ4K1KTFinxpRftLfcpMYsBvmJ/2MpMldzUi6YiPpjcIqw5lYH0wCq90zAvZiRvZju0me5GOFPZeJz+jCQMHk4DX+TZwsQ8Ll3Nik9Cdo/vn6tyCEnikdDEcYgeyM5qvFM6tWw9lpivYPaSDDxVsuJpQRGvSYIu/TMC6H4VEwbExTyqdia5VPCJwYpxoAzIGl33OyX8PeotvKI7/ml/aU8tZ",
   "signatureAlg": "rsa-sha256",
-  "ipkSize": 11347444
+  "ipkSize": 11351518
 }
