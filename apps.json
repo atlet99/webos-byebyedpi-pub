@@ -7,21 +7,21 @@
       "manifestUrl": "https://atlet99.github.io/webos-byebyedpi-pub/com.webosbyebyedpi.app.manifest.json",
       "manifest": {
         "id": "com.webosbyebyedpi.app",
-        "version": "2.6.9",
+        "version": "2.7.0",
         "type": "web",
         "title": "webOS ByeByeDPI",
         "appDescription": "ByeByeDPI DPI-bypass supervisor for rooted webOS TVs (loopback proxy, strategy probe, device-wide TUN capture).",
         "iconUri": "https://atlet99.github.io/webos-byebyedpi-pub/icon.png",
         "rootRequired": true,
-        "ipkUrl": "https://atlet99.github.io/webos-byebyedpi-pub/com.webosbyebyedpi.app_2.6.9_all.ipk",
+        "ipkUrl": "https://atlet99.github.io/webos-byebyedpi-pub/com.webosbyebyedpi.app_2.7.0_all.ipk",
         "ipkHash": {
-          "sha256": "9b3797cb52d5c0f4f2c8fa4f09e44463baf90560f42f26d6f634b2bf85e3564d"
+          "sha256": "682c9940e7536075f216d72a76e63b580829faa6e4023f5f1e35f04798f8a931"
         },
-        "ipkSha256sum": "9b3797cb52d5c0f4f2c8fa4f09e44463baf90560f42f26d6f634b2bf85e3564d",
+        "ipkSha256sum": "682c9940e7536075f216d72a76e63b580829faa6e4023f5f1e35f04798f8a931",
         "sourceUrl": "https://github.com/atlet99/webos-byebyedpi-pub",
-        "signature": "TVdN0iCivAkmLgsSzx2adUQNCrJpBfbXpg5T+nevACBGyDAl/0eyWbIxUfOpJW/QBGZGCeIwi1PRif+bVtsZcN0bPVlITHBkof1jK9KHGqUxMyD37mgejlbWO+tCSJ3JpFixr2ATyPjQlJp8ffpRuV6XhUXYWnkeA70Jo15Pq64wqkIXRmZoFpA2IM7bLyMFgsGrX8Pnxdb/uxSoXjkUGJEMJHmg4jGY4yJp3xIqxN/xT52fRiy7m+vF+HQcT+MGwcEOIgOa6Jx/AiAjjInCORbxcwxUW8FFEpUB8Pfn75EVtPlePQBy7vYllyNb23NPH5r0KE/5feeq+KfJiHA6nLwj69ReVPpzVvpA1XwHqVWYL3ytp2UF3C2R0kmI2Rt8oQZZwtDRTMBXMH2bHja5T0dfgddjYS22CO10k5k0AuY78J2jqoY+9rOmbsZCn7nlOW1DWlXU9GbzVRseCLAmfVSt2BHNsAC9cZS6kVlFbi8N9VpTna8xb2+0U2ErtSO8",
+        "signature": "oTq6OTa6mqJcyhSjqrRQcog2BcSCpJWxXB8Ylwzw35B/V8LGK54V6OFGFuGI6kJ+NUvTIk7CdnDwInH7fgUVKsRJXFeuFBMwuonWfaP+xXZz9PgxiDGn5mRVDQbXmeOve2IGoeRRyokONkxm4RBINrLES54kjb5PKpddU7+Wnqm+oC+Krv1uWY60SaINFa3BKAEcHGRV8ATHUaqeb5+wVmmpGo3JzuQBLEKJDAwH9YBaHQL/6nMNIUzzSloyRsNnh3vgO0JwUS4JSsBKwwlT7fGVBKpFn+mZjyv5SuYYffWG4lU1kTvc9BNZGgIIxBVmKd/N+XXPIViLb8OKrg4STWfq1jjsl6k+6TyK6jU7yD2PKIU61CixbP0bgchptXgalhSFFScu84e7ug3/OlJREiIdQx4nqllD/wiyPqk9r7p6raHeAdKsZMIjicbw30/RFi0aCPwxDUyT/0tCTHooS2wdmoSQ+6/KYxVP+wH4HQNMuwmePPXcQqsCcqyiDtqg",
         "signatureAlg": "rsa-sha256",
-        "ipkSize": 11354946
+        "ipkSize": 11354976
       },
       "pool": "main",
       "shortDescription": "DPI-bypass supervisor for rooted LG webOS TVs.",
